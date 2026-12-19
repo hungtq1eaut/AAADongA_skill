@@ -1,0 +1,11 @@
+Bước 3 - Kích thước ảnh
+- 100% ảnh cùng kích thước 192x272 (rộng x cao), tỷ lệ 0,71 (ảnh đứng)
+- 100% RGB -> không cần convert
+- Ảnh nhỏ: về 224 thì chiều rộng phóng to, chiều cao thu nhỏ -> không mất chi tiết đáng kể
+Bước 4 - Ảnh mẫu
+- Nền đen, 1 hạt/ảnh, chụp cận; hạt dài nằm chéo, chiếm gần hết khung
+  -> KHÔNG CenterCrop; pad viền đen thành 272x272 rồi resize 224
+- Hướng xoay ngẫu nhiên, độ sáng không đều, vài ảnh mờ
+  -> augmentation: xoay, lật, chỉnh sáng/tương phản
+- Nhóm nghi nhầm: Agropyron cristatum / elongatum / mongolicum, Achnatherum splendens
+- App mobile: hướng dẫn chụp nền ĐEN, cận hạt
