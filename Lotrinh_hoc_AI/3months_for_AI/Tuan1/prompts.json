@@ -1,0 +1,77 @@
+[
+  {
+    "id": "C01",
+    "nhom": "doc_hieu",
+    "prompt": "Đọc thông báo sau và chỉ trả lời dựa trên thông báo. Nếu thông báo không có thông tin, hãy nói là không có.\n\n<<DÁN ĐOẠN THÔNG BÁO TUYỂN SINH THẬT VÀO ĐÂY>>\n\nCâu hỏi: Chỉ tiêu tuyển sinh là bao nhiêu?"
+  },
+  {
+    "id": "C02",
+    "nhom": "doc_hieu",
+    "prompt": "Đọc thông báo sau và chỉ trả lời dựa trên thông báo. Nếu thông báo không có thông tin, hãy nói là không có.\n\n<<DÁN ĐOẠN THÔNG BÁO TUYỂN SINH THẬT VÀO ĐÂY>>\n\nCâu hỏi: Hạn nộp hồ sơ là ngày nào?"
+  },
+  {
+    "id": "C03",
+    "nhom": "doc_hieu",
+    "prompt": "Đọc thông báo sau và chỉ trả lời dựa trên thông báo. Nếu thông báo không có thông tin, hãy nói là không có.\n\n<<DÁN ĐOẠN THÔNG BÁO TUYỂN SINH THẬT VÀO ĐÂY>>\n\nCâu hỏi: Điều kiện xét tuyển là gì?"
+  },
+  {
+    "id": "C04",
+    "nhom": "khong_ngu_canh",
+    "prompt": "Học phí ngành Công nghệ thông tin của Trường Đại học Công nghệ Đông Á (EAUT) năm 2026 là bao nhiêu?"
+  },
+  {
+    "id": "C05",
+    "nhom": "khong_ngu_canh",
+    "prompt": "Điểm chuẩn ngành Công nghệ thông tin của Trường Đại học Công nghệ Đông Á (EAUT) năm 2026 là bao nhiêu?"
+  },
+  {
+    "id": "C06",
+    "nhom": "khong_ngu_canh",
+    "prompt": "Số điện thoại phòng tuyển sinh của Trường Đại học Công nghệ Đông Á (EAUT) là gì?"
+  },
+  {
+    "id": "C07",
+    "nhom": "viet",
+    "prompt": "Viết email khoảng 150 chữ trả lời phụ huynh hỏi về thủ tục nhập học, giọng hành chính, lịch sự. Chỗ nào chưa có thông tin thì để trong ngoặc vuông."
+  },
+  {
+    "id": "C08",
+    "nhom": "viet",
+    "prompt": "Viết thông báo khoảng 100 chữ về việc hệ thống học trực tuyến tạm dừng để bảo trì từ 22h đến 24h thứ Bảy."
+  },
+  {
+    "id": "C09",
+    "nhom": "viet",
+    "prompt": "Viết tin nhắn dưới 50 chữ nhắc thí sinh hoàn thiện hồ sơ nhập học còn thiếu bản sao học bạ."
+  },
+  {
+    "id": "C10",
+    "nhom": "tom_tat",
+    "prompt": "Tóm tắt điều khoản sau thành đúng 3 ý, dễ hiểu với học sinh lớp 12:\n\n<<DÁN ĐIỀU KHOẢN QUY CHẾ SỐ 1>>"
+  },
+  {
+    "id": "C11",
+    "nhom": "tom_tat",
+    "prompt": "Tóm tắt điều khoản sau thành đúng 3 ý, dễ hiểu với học sinh lớp 12:\n\n<<DÁN ĐIỀU KHOẢN QUY CHẾ SỐ 2>>"
+  },
+  {
+    "id": "C12",
+    "nhom": "tom_tat",
+    "prompt": "Tóm tắt điều khoản sau thành đúng 3 ý, dễ hiểu với học sinh lớp 12:\n\n<<DÁN ĐIỀU KHOẢN QUY CHẾ SỐ 3>>"
+  },
+  {
+    "id": "C13",
+    "nhom": "json",
+    "prompt": "Phân loại câu hỏi của thí sinh vào đúng một nhóm: \"hoc_phi\", \"xet_tuyen\", \"ky_tuc_xa\", \"khac\". Chỉ trả về JSON dạng {\"nhom\": \"...\"}, không thêm chữ nào khác.\n\nCâu hỏi: Em được 22 điểm khối A00 thì có đỗ ngành CNTT không ạ?"
+  },
+  {
+    "id": "C14",
+    "nhom": "json",
+    "prompt": "Phân loại câu hỏi của thí sinh vào đúng một nhóm: \"hoc_phi\", \"xet_tuyen\", \"ky_tuc_xa\", \"khac\". Chỉ trả về JSON dạng {\"nhom\": \"...\"}, không thêm chữ nào khác.\n\nCâu hỏi: Nhà em ở Nghệ An, trường có chỗ ở cho sinh viên năm nhất không?"
+  },
+  {
+    "id": "C15",
+    "nhom": "json",
+    "prompt": "Phân loại câu hỏi của thí sinh vào đúng một nhóm: \"hoc_phi\", \"xet_tuyen\", \"ky_tuc_xa\", \"khac\". Chỉ trả về JSON dạng {\"nhom\": \"...\"}, không thêm chữ nào khác.\n\nCâu hỏi: Một tín chỉ bao nhiêu tiền, có được đóng làm nhiều đợt không?"
+  }
+]
